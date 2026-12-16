@@ -5,7 +5,7 @@ fork: false
 # Sidebar
 contact:
   email: zacdurham@gmail.com
-  phone: ‪336.298.6774
+  phone: ‪336.560.7798
   github: zchef2k
   linkedin: zacdurham
   gitlab: 
@@ -17,6 +17,21 @@ languages:
   - idiom: French
 
 skills:
+  - category: Professional
+    skill:
+      - IT Strategy
+      - Cross-functional Leadership
+      - Change Agency
+      - Vendor Management, RFP/RFQ
+      - Contract Negotiation
+      - Technical Sales
+  - category: AI
+    skill:
+      - AIOps
+      - Agentic Orchestration
+      - MCP, RAG, Routing
+      - vLLM, llm-d
+      - Generative Assistants
   - category: Infrastructure
     skill: 
       - Nutanix HCI/AHV
@@ -42,13 +57,6 @@ skills:
       - OpenTelemetry
       - Grafana
       - Prometheus
-  - category: Professional
-    skill:
-      - IT Strategy
-      - Cross-functional Leadership
-      - Change Agency
-      - Vendor Management, RFP/RFQ
-      - Contract Negotiation
 
 # Profile
 profile: |
@@ -63,7 +71,7 @@ experience:
       Provide technical leadership and guidance to customers and internal teams on the design, implementation, and optimization of hybrid cloud platforms. Collaborate with cross-functional teams to ensure successful delivery of solutions that meet business objectives.
     responsibilities:
       - Support five customers across retail, logistics, and health care in the Southeast
-      - Close $17M TCV, $9.5M ACV, $7.6M ARR through technical selling motions and adoption efforts
+      - Close $17M TCV through technical selling motions and adoption efforts
       - Lead technical workshops, presentations, and training sessions at customer sites and industry events
 
   - role: Director of Platform Engineering
