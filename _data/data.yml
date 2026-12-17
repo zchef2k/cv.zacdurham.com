@@ -11,52 +11,50 @@ contact:
   gitlab: 
   twitter: 
 
-languages:
-  - idiom: English
-  - idiom: Russian
-  - idiom: French
-
 skills:
   - category: Professional
     skill:
       - IT Strategy
       - Cross-functional Leadership
-      - Change Agency
-      - Vendor Management, RFP/RFQ
+      - Vendor Management
+      - RFP/RFQ
       - Contract Negotiation
       - Technical Sales
   - category: AI
     skill:
-      - AIOps
-      - Agentic Orchestration
-      - MCP, RAG, Routing
+      - Agent Orchestration
+      - MCP, AIOps
+      - RAG, Vector DB
       - vLLM, llm-d
-      - Generative Assistants
-  - category: Infrastructure
+      - GenAI Assistants
+  - category: Platform
     skill: 
-      - Nutanix HCI/AHV
-      - Cisco UCS
+      - OpenShift, Kubernetes
+      - Nutanix NCP
       - VMware vSphere
-      - NetApp ONTAP
-      - Rubrik
+      - Red Hat Enterprise Linux
   - category: Cloud
     skill: 
       - Microsoft Azure
-      - Amazon Web Services
       - Oracle OCI
+      - Amazon Web Services
   - category: DevOps
     skill:
-      - Ansible
+      - Ansible, Terraform
       - Kubernetes
-      - Github
-      - CI/CD
-      - Jira
+      - CI/CD, GitOps
+      - HCP Vault
   - category: Observability
     skill:
-      - Splunk IM/APM/Core
       - OpenTelemetry
       - Grafana
       - Prometheus
+      - Splunk IM/APM/Core
+
+languages:
+  - idiom: English
+  - idiom: Russian
+  - idiom: French
 
 # Profile
 profile: |
@@ -123,6 +121,25 @@ education:
 #     link:
 #     authors:
 #     conference:
+
+affiliations:
+  - title: Red Hat Technology Thought Leadership Accelerator
+    version: 2027 Cohort Inductee
+
+certifications:
+  - title: Red Hat Certified Systems Administrator (RHCSA)
+    #issuer: Red Hat
+    version: RHEL 10
+    #valid_until:
+  - title: Microsoft Azure Fundamentals (AZ-900)
+    #issuer: Microsoft
+    #valid_until: 08/2025
+
+# affiliations:
+#   - title:
+#     role:
+#     version:
+#     time:
 
 # projects:
 #   - title:

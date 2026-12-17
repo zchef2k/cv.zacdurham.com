@@ -1,0 +1,21 @@
+.certifications {
+    .title {
+        @include header;
+    }
+    .certification-item {
+        margin-bottom: 20px;
+        .name {
+            @include sub-header;
+        }
+        .issuer {
+            @include body-text;
+            font-weight: bold;
+        }
+        .version {
+            @include body-text;
+        }
+        .valid-until {
+            @include body-text;
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{% assign certifications = site.data.data.certifications %}
+{% if certifications %}
+<section class="certifications">
+    <h2 class="title">Certifications</h2>
+    {% for cert in certifications %}
+        <div class="certification-item">
+            <div class="name">{{ cert.title }}</div>
+            {% if cert.issuer %}<div class="issuer">{{ cert.issuer }}</div>{% endif %}
+            {% if cert.version %}<div class="version">{{ cert.version }}</div>{% endif %}
+            {% if cert.valid_until %}<div class="valid-until">Valid until {{ cert.valid_until }}</div>{% endif %}
+        </div>
+    {% endfor %}
+</section>
+{% endif %}

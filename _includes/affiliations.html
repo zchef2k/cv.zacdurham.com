@@ -1,0 +1,14 @@
+{% assign affiliations = site.data.data.affiliations %}
+{% if affiliations %}
+<section class="affiliations">
+    <h2 class="title">Affiliations</h2>
+    {% for aff in affiliations %}
+        <div class="affiliation-item">
+            <div class="name">{{ aff.title }}</div>
+            {% if aff.role %}<div class="role">{{ aff.role }}</div>{% endif %}
+            {% if aff.version %}<div class="version">{{ aff.version }}</div>{% endif %}
+            {% if aff.time %}<div class="time">{{ aff.time }}</div>{% endif %}
+        </div>
+    {% endfor %}
+</section>
+{% endif %}

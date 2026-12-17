@@ -1,0 +1,21 @@
+.affiliations {
+    .title {
+        @include header;
+    }
+    .affiliation-item {
+        margin-bottom: 20px;
+        .name {
+            @include sub-header;
+        }
+        .role {
+            @include body-text;
+            font-weight: bold;
+        }
+        .version {
+            @include body-text;
+        }
+        .time {
+            @include body-text;
+        }
+    }
+}
